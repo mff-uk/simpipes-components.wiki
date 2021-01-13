@@ -1,6 +1,6 @@
 # Text-based Similarity Production Pipeline using Word2Vec Embedding
 
-```
+```bash
 # Extracts metadata from DCAT-AP compatible TriG file.
 python3 extractors/extract-metadata-descriptor/dcat-ap-extractor/dcat-ap-extractor.py \
     --input ./data/input/2020.04.20-data.gov.cz-no-cuzk.trig \
